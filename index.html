@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=20261124a">
-<link rel="stylesheet" href="css/exhibitors.css?v=20261126b">
+<link rel="stylesheet" href="css/exhibitors.css?v=20261126c">
 <link rel="stylesheet" href="css/loader.css?v=20261116a">
 <script type="application/ld+json">
 {
@@ -405,7 +405,6 @@
       <div class="ex-marquee" data-ex-marquee>
         <ul class="ex-logos" data-ex-strip></ul>
       </div>
-      <button type="button" class="ex-pause" data-ex-pause aria-pressed="false">ロゴの動きを止める</button>
       <p data-ex-empty hidden>出展者は決まりしだい掲載します｡</p>
     </div>
   </section>
@@ -589,7 +588,11 @@
       <p class="h2-en">EXHIBITORS</p>
       <h2 class="h2" id="ex-ttl">出展者紹介</h2>
       <p class="ex-lead"><span class="ib">当日はGR車のためのパーツ・ホイール・コーティング・ラッピングなどの</span><span class="ib">企業様が出展します｡</span><span class="ib">気になるブースにぜひ立ち寄ってください｡</span></p>
-      <ul class="ex-rows" data-ex-cards></ul>
+      <div class="ex-catbar">
+        <p class="ex-catbar-k">カテゴリーから探す</p>
+        <div class="ex-catbar-list" data-ex-cats></div>
+      </div>
+      <ul class="ex-cards" data-ex-cards></ul>
       <p data-ex-empty hidden>出展者は決まりしだい掲載します｡</p>
       <div class="ex-foot">
         <a class="btn btn-red btn-lg" href="exhibitors/">出展者一覧・詳しい情報を見る</a>
@@ -863,7 +866,7 @@
 <script src="js/photos.js?v=20261115j"></script>
 <script src="js/song.js?v=20261121e"></script>
 <script src="js/main.js?v=20261126a"></script>
-<script src="js/exhibitors.js?v=20261126b"></script>
+<script src="js/exhibitors.js?v=20261126c"></script>
 <div class="ex-preview-flag" aria-hidden="true">プレビュー：出展者はダミー情報です</div>
 </body>
 </html>

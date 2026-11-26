@@ -1,5 +1,5 @@
 {
-  "_note": "出展者の情報。ここを書き換えると、トップのロゴ帯・出展者紹介・出展者ページ（exhibitors/）がまとめて変わる。いまは全部ダミー（2026-11-26 プレビュー用）。",
+  "_note": "出展者の情報。ここを書き換えると、トップのロゴ帯・出展者紹介・出展者ページ（exhibitors/）がまとめて変わる。いまは全部ダミー（2026-11-26 プレビュー用）。 写真（photos）は1社2枚程度。詳細ページのスライダーは「ロゴ → 写真」の順。トップはロゴだけ。",
   "exhibitors": [
     {
       "id": "sample-wheels",
@@ -7,8 +7,6 @@
       "name_en": "SAMPLE WHEELS",
       "category": "ホイール",
       "logo": "img/exhibitors/logo-sample-wheels.svg",
-      "photo": "img/gal/G391.webp",
-      "photo_alt": "GRコペンの鍛造ホイール（ダミー写真）",
       "catch": "サーキットでも街乗りでも､軽さで選ぶ鍛造ホイール",
       "intro": "GR車向けのサイズ・オフセットをそろえた鍛造ホイールを企画・製造しています（ダミーの紹介文です）｡ブースでは新色の実物を展示し､車種ごとの適合をその場でご案内します｡",
       "booth": "新作ホイールの展示・適合相談・GR SUMMIT限定の特典あり（予定）",
@@ -19,7 +17,17 @@
       "holiday": "日曜・祝日",
       "url": "https://example.com/",
       "instagram": "https://www.instagram.com/",
-      "x": "https://x.com/"
+      "x": "https://x.com/",
+      "photos": [
+        {
+          "src": "img/gal/G391.webp",
+          "alt": "GRコペンの鍛造ホイール（ダミー写真）"
+        },
+        {
+          "src": "img/gal/G191.webp",
+          "alt": "サンプルホイール株式会社の写真 2（ダミー写真）"
+        }
+      ]
     },
     {
       "id": "dummy-exhaust",
@@ -27,8 +35,6 @@
       "name_en": "DUMMY EXHAUST",
       "category": "パーツ",
       "logo": "img/exhibitors/logo-dummy-exhaust.svg",
-      "photo": "img/gal/G341.webp",
-      "photo_alt": "ボンネットを開けたGRヤリス（ダミー写真）",
       "catch": "車検対応のまま､音にこだわるマフラー",
       "intro": "GRヤリス・GR86・GRスープラ用のマフラーを開発しています（ダミーの紹介文です）｡当日はデモカーで音の聞き比べができます｡",
       "booth": "デモカー展示・サウンド聞き比べ",
@@ -39,7 +45,17 @@
       "holiday": "水曜",
       "url": "https://example.com/",
       "instagram": "https://www.instagram.com/",
-      "x": ""
+      "x": "",
+      "photos": [
+        {
+          "src": "img/gal/G341.webp",
+          "alt": "ボンネットを開けたGRヤリス（ダミー写真）"
+        },
+        {
+          "src": "img/gal/G331.webp",
+          "alt": "ダミーエキゾーストの写真 2（ダミー写真）"
+        }
+      ]
     },
     {
       "id": "sample-suspension",
@@ -47,8 +63,6 @@
       "name_en": "SAMPLE SUSPENSION",
       "category": "パーツ",
       "logo": "img/exhibitors/logo-sample-suspension.svg",
-      "photo": "img/gal/G191.webp",
-      "photo_alt": "車高を落とした白のGR86（ダミー写真）",
       "catch": "乗り心地を残して低く｡GR専用の車高調",
       "intro": "街乗りからサーキットまで使える車高調整式サスペンションを作っています（ダミーの紹介文です）｡セッティングの相談はスタッフにお気軽にどうぞ｡",
       "booth": "カットモデル展示・セッティング相談",
@@ -59,7 +73,17 @@
       "holiday": "土日・祝日",
       "url": "https://example.com/",
       "instagram": "",
-      "x": "https://x.com/"
+      "x": "https://x.com/",
+      "photos": [
+        {
+          "src": "img/gal/G191.webp",
+          "alt": "車高を落とした白のGR86（ダミー写真）"
+        },
+        {
+          "src": "img/gal/G151.webp",
+          "alt": "サンプルサスペンション工業の写真 2（ダミー写真）"
+        }
+      ]
     },
     {
       "id": "dummy-aero",
@@ -67,8 +91,6 @@
       "name_en": "DUMMY AERO",
       "category": "パーツ",
       "logo": "img/exhibitors/logo-dummy-aero.svg",
-      "photo": "img/gal/G181.webp",
-      "photo_alt": "黒のGRスープラ（ダミー写真）",
       "catch": "純正の形を生かすカーボンエアロ",
       "intro": "純正ラインに合わせたカーボン製のリップ・ウイング・ディフューザーを製作しています（ダミーの紹介文です）｡",
       "booth": "装着車の展示・パーツの実物展示",
@@ -79,7 +101,17 @@
       "holiday": "火曜",
       "url": "https://example.com/",
       "instagram": "https://www.instagram.com/",
-      "x": "https://x.com/"
+      "x": "https://x.com/",
+      "photos": [
+        {
+          "src": "img/gal/G181.webp",
+          "alt": "黒のGRスープラ（ダミー写真）"
+        },
+        {
+          "src": "img/gal/G161.webp",
+          "alt": "ダミーエアロデザインの写真 2（ダミー写真）"
+        }
+      ]
     },
     {
       "id": "sample-coating",
@@ -87,8 +119,6 @@
       "name_en": "SAMPLE COATING",
       "category": "コーティング",
       "logo": "img/exhibitors/logo-sample-coating.svg",
-      "photo": "img/gal/G231.webp",
-      "photo_alt": "ヘッドライトに映り込む会場の景色（ダミー写真）",
       "catch": "濃色車の深いツヤを長く保つガラスコーティング",
       "intro": "GR車の施工実績が多いコーティング専門店です（ダミーの紹介文です）｡会場では施工前後のパネル比較と､洗車のコツをお伝えします｡",
       "booth": "施工前後のパネル比較・メンテナンス相談",
@@ -99,7 +129,17 @@
       "holiday": "月曜",
       "url": "https://example.com/",
       "instagram": "https://www.instagram.com/",
-      "x": ""
+      "x": "",
+      "photos": [
+        {
+          "src": "img/gal/G231.webp",
+          "alt": "ヘッドライトに映り込む会場の景色（ダミー写真）"
+        },
+        {
+          "src": "img/gal/G201.webp",
+          "alt": "サンプルコーティングの写真 2（ダミー写真）"
+        }
+      ]
     },
     {
       "id": "dummy-wrap",
@@ -107,8 +147,6 @@
       "name_en": "DUMMY WRAP STUDIO",
       "category": "ラッピング",
       "logo": "img/exhibitors/logo-dummy-wrap.svg",
-      "photo": "img/gal/G271.webp",
-      "photo_alt": "オレンジのGRスープラ（ダミー写真）",
       "catch": "色替え・部分ラッピング・PPFまで",
       "intro": "フルラッピングによる色替えから､ルーフやミラーの部分ラッピング､傷を防ぐプロテクションフィルムまで手がけています（ダミーの紹介文です）｡",
       "booth": "カラーサンプルの展示・お見積り相談",
@@ -119,7 +157,17 @@
       "holiday": "不定休",
       "url": "https://example.com/",
       "instagram": "https://www.instagram.com/",
-      "x": "https://x.com/"
+      "x": "https://x.com/",
+      "photos": [
+        {
+          "src": "img/gal/G271.webp",
+          "alt": "オレンジのGRスープラ（ダミー写真）"
+        },
+        {
+          "src": "img/gal/G281.webp",
+          "alt": "ダミーラッピングスタジオの写真 2（ダミー写真）"
+        }
+      ]
     }
   ]
 }
