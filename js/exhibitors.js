@@ -17,22 +17,96 @@
     .then(function(d){ render((d && d.exhibitors) || []); })
     .catch(function(){ document.querySelectorAll('[data-ex-empty]').forEach(function(el){ el.hidden = false; }); });
 
+  var REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function shuffle(a){ a = a.slice(); for(var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
   function render(list){
     if(!list.length){ document.querySelectorAll('[data-ex-empty]').forEach(function(el){ el.hidden = false; }); return; }
-    strip(list); cards(list); detail(list);
+    /* ロゴ帯・出展者紹介・出展者ページとも、読み込みごとにランダムな順番 */
+    strip(shuffle(list)); cards(shuffle(list)); detail(shuffle(list));
   }
 
   /* ファーストビュー下のロゴ帯 */
+  /* 右から左へ流れ続けるロゴ（無限ループ）。同じ並びを2回つなげて -50% 動かす */
   function strip(list){
     var el = document.querySelector('[data-ex-strip]');
     if(!el) return;
-    el.innerHTML = list.map(function(x){
-      return '<li><a class="ex-logo" href="' + PAGE + '#' + esc(x.id) + '">' +
-        '<img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + '" width="320" height="120" loading="lazy" decoding="async"></a></li>';
-    }).join('');
     var n = document.querySelector('[data-ex-count]');
     if(n) n.textContent = list.length;
+    function item(x, clone){
+      return '<li' + (clone ? ' aria-hidden="true"' : '') + '><a class="ex-logo" href="' + PAGE + '#' + esc(x.id) + '"' + (clone ? ' tabindex="-1"' : '') + '>' +
+        '<img src="' + BASE + esc(x.logo) + '" alt="' + (clone ? '' : esc(x.name)) + '" width="320" height="120" decoding="async"></a></li>';
+    }
+    var box = document.querySelector('[data-ex-marquee]');
+    var btn = document.querySelector('[data-ex-pause]');
+    if(REDUCE || !box){
+      el.innerHTML = list.map(function(x){ return item(x, false); }).join('');
+      if(btn) btn.hidden = true;
+      return;
+    }
+    function build(){
+      var probe = el.firstElementChild;
+      var w = probe ? probe.getBoundingClientRect().width + parseFloat(getComputedStyle(el).columnGap || 0) : 0;
+      if(!w){ el.innerHTML = item(list[0], false); return build(); }
+      /* 1周分が画面幅より長くなるまで並びをくり返す */
+      var reps = Math.max(1, Math.ceil(box.clientWidth / (w * list.length)));
+      var group = [];
+      for(var r = 0; r < reps; r++) group = group.concat(list);
+      el.innerHTML = group.map(function(x, i){ return item(x, i >= list.length); }).join('') +
+                     group.map(function(x){ return item(x, true); }).join('');
+      var dist = w * group.length;
+      el.style.setProperty('--ex-dist', dist + 'px');
+      el.style.setProperty('--ex-dur', Math.max(12, dist / 45) + 's');
+      box.classList.add('is-run');
+    }
+    build();
+    var rw = 0;
+    addEventListener('resize', function(){ clearTimeout(rw); rw = setTimeout(function(){ box.classList.remove('is-run'); el.innerHTML = item(list[0], false); build(); }, 250); });
+    if(btn){
+      btn.addEventListener('click', function(){
+        var on = btn.getAttribute('aria-pressed') !== 'true';
+        btn.setAttribute('aria-pressed', String(on));
+        box.classList.toggle('is-paused', on);
+        btn.textContent = on ? 'ロゴの動きを再開する' : 'ロゴの動きを止める';
+      });
+    }
   }
+
+  /* 「出展者様はこちら」：トップの出展者紹介へ */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href="#exhibitors"]');
+    if(!a) return;
+    var t = document.getElementById('exhibitors');
+    if(!t) return;
+    e.preventDefault();
+    t.scrollIntoView({behavior: REDUCE ? 'auto' : 'smooth'});
+    history.replaceState(null, '', '#exhibitors');
+  });
+
+  /* ファーストビューの演出が終わったら、少し待ってロゴ帯全体が見える所まで送る */
+  var touched = false;
+  ['wheel','touchstart','keydown','mousedown'].forEach(function(ev){ addEventListener(ev, function(){ touched = true; }, {passive:true}); });
+  addEventListener('gr:introdone', function(){
+    touched = false;
+    setTimeout(function(){
+      var sec = document.querySelector('.ex-strip');
+      if(!sec || touched) return;
+      var r = sec.getBoundingClientRect();
+      var hh = document.querySelector('.hdr') ? document.querySelector('.hdr').getBoundingClientRect().height : 0;
+      var to = scrollY + r.bottom - innerHeight + 16;
+      to = Math.min(to, scrollY + r.top - hh);  /* 帯の上が見出しの下に隠れない範囲 */
+      if(to <= scrollY + 2) return;
+      if(REDUCE){ scrollTo(0, to); return; }
+      var from = scrollY, t0 = performance.now(), D = 650;
+      var back = function(t){ var c = 1.4; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+      (function step(now){
+        if(touched) return;
+        var t = Math.min(1, (now - t0) / D);
+        scrollTo(0, from + (to - from) * back(t));
+        if(t < 1) requestAnimationFrame(step);
+      })(t0);
+    }, 1200);
+  });
 
   /* トップの出展者紹介 */
   function cards(list){

@@ -101,13 +101,13 @@ let autoId=null;
 function stopAuto(){ if(autoId){cancelAnimationFrame(autoId);autoId=null;} }
 function autoScroll(){
   const target=introEnd();
-  if(REDUCE){ window.scrollTo(0,target); render(); return; }
+  if(REDUCE){ window.scrollTo(0,target); render(); window.dispatchEvent(new Event('gr:introdone')); return; }
   const from=window.scrollY, t0=performance.now();
   const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
   (function step(now){
     const t=Math.min(1,(now-t0)/AUTO_DURATION);
     window.scrollTo(0, from+(target-from)*ease(t));
-    if(t<1) autoId=requestAnimationFrame(step); else autoId=null;
+    if(t<1) autoId=requestAnimationFrame(step); else { autoId=null; window.dispatchEvent(new Event('gr:introdone')); }
   })(t0);
 }
 ['wheel','touchstart','keydown','mousedown'].forEach(ev=>window.addEventListener(ev,stopAuto,{passive:true}));

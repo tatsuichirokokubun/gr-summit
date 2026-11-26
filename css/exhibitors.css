@@ -107,3 +107,20 @@
 .ex-logos li,.ex-row-link>*,.ex-item>*,.ex-item-head>div{min-width:0}
 .ex-item-name,.ex-row-name{overflow-wrap:anywhere}
 .foot-r a,.exp-crumb a{display:inline-block;padding:12px 0}
+
+/* ロゴの無限スライダー */
+.ex-marquee{overflow:hidden;margin:0 calc(50% - 50vw);padding:0 0 4px}
+.ex-marquee .ex-logos{display:flex;gap:8px;width:max-content;padding:2px 0}
+.ex-marquee .ex-logos li{flex:0 0 auto;width:220px}
+.ex-marquee.is-run .ex-logos{animation:exMarquee var(--ex-dur,30s) linear infinite}
+.ex-marquee.is-run:hover .ex-logos,.ex-marquee.is-run:focus-within .ex-logos,.ex-marquee.is-paused .ex-logos{animation-play-state:paused}
+@keyframes exMarquee{from{transform:translateX(0)}to{transform:translateX(calc(-1 * var(--ex-dist,50%)))}}
+.ex-pause{margin-top:12px;min-height:44px;padding:8px 14px;background:transparent;color:var(--mute);border:1px solid #3a3a40;font-size:14px;font-weight:700;cursor:pointer}
+.ex-pause:hover{color:var(--white);border-color:var(--white)}
+.ex-pause[hidden]{display:none}
+@media (max-width:768px){.ex-marquee .ex-logos li{width:150px}.ex-marquee .ex-logos{gap:6px}}
+@media (prefers-reduced-motion:reduce){
+  .ex-marquee{margin:0;overflow:visible}
+  .ex-marquee .ex-logos{display:grid;width:auto;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .ex-marquee .ex-logos li{width:auto}
+}
