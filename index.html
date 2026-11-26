@@ -29,6 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=20261124a">
+<link rel="stylesheet" href="css/exhibitors.css?v=20261126a">
 <link rel="stylesheet" href="css/loader.css?v=20261116a">
 <script type="application/ld+json">
 {
@@ -390,7 +391,22 @@
   </div>
 </section>
 
-<main id="main">
+<main id="main" data-ex-base="">
+  <!-- exhibitors logo strip (data/exhibitors.json) -->
+  <section class="ex-strip" aria-labelledby="exs-ttl">
+    <div class="wrap">
+      <div class="ex-strip-head">
+        <div>
+          <p class="h2-en">EXHIBITORS</p>
+          <h2 class="ex-strip-ttl" id="exs-ttl">出展者<small>出展が決まった企業様（<span data-ex-count>-</span>社）</small></h2>
+        </div>
+        <a class="ex-strip-all" href="exhibitors/">出展者一覧を見る</a>
+      </div>
+      <ul class="ex-logos" data-ex-strip></ul>
+      <p data-ex-empty hidden>出展者は決まりしだい掲載します｡</p>
+    </div>
+  </section>
+
   <!-- entry start banner -->
   <section class="open" aria-labelledby="open-ttl">
     <div class="wrap open-grid">
@@ -638,6 +654,21 @@
 
   <div class="ticker" aria-hidden="true"><div class="ticker-in"><span>GR SUMMIT 2027</span><span>2027.03.14 SUN</span><span>FUJI SPEEDWAY P7</span><span>ENTRY START 2026.12.15 TUE</span><span>GO TO GR!!</span><span>GR SUMMIT 2027</span><span>2027.03.14 SUN</span><span>FUJI SPEEDWAY P7</span><span>ENTRY START 2026.12.15 TUE</span><span>GO TO GR!!</span></div></div>
 
+  <!-- exhibitors (data/exhibitors.json) -->
+  <section class="sec bg-ex" id="exhibitors" aria-labelledby="ex-ttl">
+    <div class="wrap">
+      <p class="h2-en">EXHIBITORS</p>
+      <h2 class="h2" id="ex-ttl">出展者紹介</h2>
+      <p class="ex-lead"><span class="ib">当日はGR車のためのパーツ・ホイール・コーティング・ラッピングなどの</span><span class="ib">企業様が出展します｡</span><span class="ib">気になるブースにぜひ立ち寄ってください｡</span></p>
+      <ul class="ex-rows" data-ex-cards></ul>
+      <p data-ex-empty hidden>出展者は決まりしだい掲載します｡</p>
+      <div class="ex-foot">
+        <a class="btn btn-red btn-lg" href="exhibitors/">出展者一覧・詳しい情報を見る</a>
+        <p class="ex-recruit">出展をご検討の企業様は<a href="mailto:event@legendaryworks.co.jp?subject=GR%20SUMMIT%202027%20%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">メール</a>または公式LINEからご連絡ください｡</p>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section class="sec bg-faq" id="faq" aria-labelledby="faq-ttl">
     <div class="wrap">
@@ -816,7 +847,7 @@
 <footer>
   <div class="wrap">
     <div><img class="foot-logo" src="img/logo-w.png" width="320" height="125" alt="GR SUMMIT" loading="lazy"><b>主催・運営：株式会社LEGENDARY WORKS ／ GR SUMMIT運営事務局</b>event@legendaryworks.co.jp</div>
-    <div class="foot-r"><a href="game/">ミニゲーム GR SUMMIT DASH</a><span>© 2026 Legendary Works, Inc.</span></div>
+    <div class="foot-r"><a href="exhibitors/">出展者一覧</a><a href="game/">ミニゲーム GR SUMMIT DASH</a><span>© 2026 Legendary Works, Inc.</span></div>
   </div>
 </footer>
 
@@ -829,5 +860,7 @@
 <script src="js/photos.js?v=20261115j"></script>
 <script src="js/song.js?v=20261121e"></script>
 <script src="js/main.js?v=20261124a"></script>
+<script src="js/exhibitors.js?v=20261126a"></script>
+<div class="ex-preview-flag" aria-hidden="true">プレビュー：出展者はダミー情報です</div>
 </body>
 </html>
