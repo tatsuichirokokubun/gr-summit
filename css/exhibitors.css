@@ -1,4 +1,4 @@
-/* ---------- 出展者（ロゴ帯・トップ紹介・出展者ページ） ---------- */
+/* ---------- 出展社（ロゴ帯・トップ紹介・出展社ページ） ---------- */
 .ex-preview-flag{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:400;background:#ffd400;color:#000;font-size:14px;font-weight:800;line-height:1.4;padding:8px 12px;border:2px solid #000;pointer-events:none}
 
 .ex-cat{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;line-height:1;padding:6px 8px;border:1px solid currentColor;color:var(--red)}
@@ -17,7 +17,7 @@
 .ex-logo:hover{outline-color:var(--red)}
 .ex-logo:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 
-/* トップの出展者紹介 */
+/* トップの出展社紹介 */
 .bg-ex{background:#0d0d10;border-top:1px solid var(--line)}
 .ex-lead{color:#d0d0d5;font-size:16px;max-width:44em;margin-bottom:40px}
 .ex-rows{list-style:none;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
@@ -38,7 +38,7 @@
 .ex-recruit{font-size:15px;color:#c9c9cf}
 .ex-recruit a{color:var(--white);font-weight:700;text-underline-offset:4px}
 
-/* 出展者ページ */
+/* 出展社ページ */
 .exp-hero{padding:calc(var(--hh) + 72px + env(safe-area-inset-top,0px)) 0 48px;background:#000;border-bottom:1px solid var(--line)}
 .exp-hero .h2{margin-bottom:12px}
 .exp-hero p:not(.h2-en){color:#d0d0d5;max-width:44em;font-size:16px}
@@ -122,7 +122,7 @@
   .ex-marquee .ex-logos li{width:auto}
 }
 
-/* トップの出展者紹介：ロゴ＋カテゴリー（写真なし） */
+/* トップの出展社紹介：ロゴ＋カテゴリー（写真なし） */
 a.ex-cat{text-decoration:none;padding:8px 10px;min-height:32px;display:inline-flex;align-items:center}
 a.ex-cat:hover{background:var(--red);color:#fff;border-color:var(--red)}
 .ex-catbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:32px}
@@ -139,7 +139,7 @@ a.ex-chip{text-decoration:none}
 .ex-card-name:hover{text-decoration:underline;text-underline-offset:4px}
 .ex-card-catch{font-size:15px;color:#c9c9cf;line-height:1.6}
 
-/* 出展者ページ：ロゴ → 写真のスライダー */
+/* 出展社ページ：ロゴ → 写真のスライダー */
 .ex-slider{position:relative;align-self:start;min-width:0}
 .ex-track{list-style:none;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:3/2;background:#222}
 .ex-track::-webkit-scrollbar{display:none}

@@ -1,4 +1,4 @@
-/* 出展者：data/exhibitors.json から、ロゴ帯・トップの紹介・出展者ページを描く */
+/* 出展社：data/exhibitors.json から、ロゴ帯・トップの紹介・出展社ページを描く */
 (function(){
   'use strict';
   var root = document.querySelector('[data-ex-base]');
@@ -23,7 +23,7 @@
 
   function render(list){
     if(!list.length){ document.querySelectorAll('[data-ex-empty]').forEach(function(el){ el.hidden = false; }); return; }
-    /* ロゴ帯・出展者紹介・出展者ページとも、読み込みごとにランダムな順番 */
+    /* ロゴ帯・出展社紹介・出展社ページとも、読み込みごとにランダムな順番 */
     strip(shuffle(list)); cards(shuffle(list)); detail(shuffle(list));
   }
 
@@ -61,7 +61,7 @@
     });
   }
 
-  /* ---------- トップの出展者紹介（ロゴだけ＋カテゴリー） ---------- */
+  /* ---------- トップの出展社紹介（ロゴだけ＋カテゴリー） ---------- */
   function cards(list){
     var el = document.querySelector('[data-ex-cards]');
     if(!el) return;
@@ -83,7 +83,7 @@
     }).join('');
   }
 
-  /* ---------- 出展者ページ（exhibitors/） ---------- */
+  /* ---------- 出展社ページ（exhibitors/） ---------- */
   function slider(x){
     var slides = [{logo:true}].concat(x.photos || []);
     var total = slides.length;
@@ -187,7 +187,7 @@
     sync();
   }
 
-  /* ---------- 「出展者様はこちら」：トップの出展者紹介へ ---------- */
+  /* ---------- 「出展社様はこちら」：トップの出展社紹介へ ---------- */
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href="#exhibitors"]');
     if(!a) return;
