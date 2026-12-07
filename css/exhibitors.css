@@ -171,3 +171,6 @@ a.ex-chip{text-decoration:none}
 }
 @media (prefers-reduced-motion:reduce){.ex-card-logo,.ex-nav{transition:none}}
 .ex-item-en{margin-bottom:16px}
+/* 縦長・大きい実ロゴでも枠（8:3）を広げない（2026-12-07） */
+.ex-logo,.ex-row-logo,.ex-item-logo,.ex-card-logo{overflow:hidden;min-height:0}
+.ex-logo img,.ex-row-logo img,.ex-item-logo img,.ex-card-logo img{min-height:0;max-height:100%}
