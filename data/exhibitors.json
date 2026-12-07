@@ -1,173 +1,100 @@
 {
-  "_note": "出展社の情報。ここを書き換えると、トップのロゴ帯・出展社紹介・出展社ページ（exhibitors/）がまとめて変わる。いまは全部ダミー（2026-11-26 プレビュー用）。 写真（photos）は1社2枚程度。詳細ページのスライダーは「ロゴ → 写真」の順。トップはロゴだけ。",
+  "_note": "出展社の情報。ここを書き換えると、トップのロゴ帯・出展社紹介・出展社ページ（exhibitors/）がまとめて変わる。2026-12-07 第1弾5社（本人共有）。会社情報は各社の公式サイトから。ロゴは仮（文字だけ）で、正式ロゴ・写真・当日のブース内容は各社から受け取ったら差し替える。写真（photos）は1社2枚程度、詳細ページのスライダーは「ロゴ → 写真」の順。",
   "exhibitors": [
     {
-      "id": "sample-wheels",
-      "name": "サンプルホイール株式会社",
-      "name_en": "SAMPLE WHEELS",
+      "id": "rays",
+      "name": "株式会社レイズ",
+      "name_en": "RAYS",
       "category": "ホイール",
-      "logo": "img/exhibitors/logo-sample-wheels.svg",
-      "catch": "サーキットでも街乗りでも､軽さで選ぶ鍛造ホイール",
-      "intro": "GR車向けのサイズ・オフセットをそろえた鍛造ホイールを企画・製造しています（ダミーの紹介文です）｡ブースでは新色の実物を展示し､車種ごとの適合をその場でご案内します｡",
-      "booth": "新作ホイールの展示・適合相談・GR SUMMIT限定の特典あり（予定）",
-      "address": "静岡県〇〇市〇〇町1-2-3（ダミー）",
-      "map_query": "富士スピードウェイ",
-      "tel": "000-0000-0001",
-      "hours": "10:00〜18:00",
-      "holiday": "日曜・祝日",
-      "url": "https://example.com/",
-      "instagram": "https://www.instagram.com/",
-      "x": "https://x.com/",
-      "photos": [
-        {
-          "src": "img/gal/G391.webp",
-          "alt": "GRコペンの鍛造ホイール（ダミー写真）"
-        },
-        {
-          "src": "img/gal/G191.webp",
-          "alt": "サンプルホイール株式会社の写真 2（ダミー写真）"
-        }
-      ]
+      "logo": "img/exhibitors/logo-rays.svg",
+      "catch": "レースから生まれたホイールづくり",
+      "intro": "大阪・東大阪のホイールメーカーです｡VOLK RACING､gramLIGHTS､HOMURAなどのブランドを展開し､「The Concept is Racing」を掲げてモータースポーツで培った技術を市販ホイールに生かしています｡",
+      "booth": "",
+      "address": "大阪府東大阪市長田西2-4-7",
+      "map_query": "大阪府東大阪市長田西2-4-7 株式会社レイズ",
+      "tel": "06-6787-1110",
+      "hours": "",
+      "holiday": "",
+      "url": "https://www.rayswheels.co.jp/",
+      "instagram": "https://www.instagram.com/rayswheels_official/",
+      "x": "https://x.com/rayswheels_",
+      "photos": []
     },
     {
-      "id": "dummy-exhaust",
-      "name": "ダミーエキゾースト",
-      "name_en": "DUMMY EXHAUST",
-      "category": "パーツ",
-      "logo": "img/exhibitors/logo-dummy-exhaust.svg",
-      "catch": "車検対応のまま､音にこだわるマフラー",
-      "intro": "GRヤリス・GR86・GRスープラ用のマフラーを開発しています（ダミーの紹介文です）｡当日はデモカーで音の聞き比べができます｡",
-      "booth": "デモカー展示・サウンド聞き比べ",
-      "address": "愛知県〇〇市〇〇4-5-6（ダミー）",
-      "map_query": "富士スピードウェイ",
-      "tel": "000-0000-0002",
-      "hours": "9:00〜19:00",
-      "holiday": "水曜",
-      "url": "https://example.com/",
-      "instagram": "https://www.instagram.com/",
-      "x": "",
-      "photos": [
-        {
-          "src": "img/gal/G341.webp",
-          "alt": "ボンネットを開けたGRヤリス（ダミー写真）"
-        },
-        {
-          "src": "img/gal/G331.webp",
-          "alt": "ダミーエキゾーストの写真 2（ダミー写真）"
-        }
-      ]
+      "id": "work",
+      "name": "株式会社ワーク",
+      "name_en": "WORK",
+      "category": "ホイール",
+      "logo": "img/exhibitors/logo-work.svg",
+      "catch": "1977年創業､東大阪のアルミホイールメーカー",
+      "intro": "自動車用アルミホイールの企画・開発・製造・販売を手がけています｡ホイールは車の印象を大きく変えるものと考え､オーナーが思い描く形に近づけるホイールづくりを続けています｡",
+      "booth": "",
+      "address": "大阪府東大阪市長田西4-1-13",
+      "map_query": "大阪府東大阪市長田西4-1-13 株式会社ワーク",
+      "tel": "06-6746-1133",
+      "hours": "",
+      "holiday": "",
+      "url": "https://www.work-wheels.co.jp/",
+      "instagram": "https://www.instagram.com/workwheelsjapan/",
+      "x": "https://x.com/workwheelsjapan",
+      "photos": []
     },
     {
-      "id": "sample-suspension",
-      "name": "サンプルサスペンション工業",
-      "name_en": "SAMPLE SUSPENSION",
-      "category": "パーツ",
-      "logo": "img/exhibitors/logo-sample-suspension.svg",
-      "catch": "乗り心地を残して低く｡GR専用の車高調",
-      "intro": "街乗りからサーキットまで使える車高調整式サスペンションを作っています（ダミーの紹介文です）｡セッティングの相談はスタッフにお気軽にどうぞ｡",
-      "booth": "カットモデル展示・セッティング相談",
-      "address": "神奈川県〇〇市〇〇7-8-9（ダミー）",
-      "map_query": "富士スピードウェイ",
-      "tel": "000-0000-0003",
-      "hours": "10:00〜17:00",
-      "holiday": "土日・祝日",
-      "url": "https://example.com/",
+      "id": "kw",
+      "name": "KW AUTOMOTIVE JAPAN株式会社",
+      "name_en": "KW",
+      "category": "サスペンション",
+      "logo": "img/exhibitors/logo-kw.svg",
+      "catch": "ドイツ生まれのサスペンション､日本総発売元",
+      "intro": "ドイツのサスペンションブランドKWの日本総発売元です｡街乗り向けからサーキット向けまで車高調・スプリングをそろえ､車種別の製品検索や取扱店の案内も行っています｡横浜には旗艦店があります｡",
+      "booth": "",
+      "address": "京都府京都市右京区西院寿町13",
+      "map_query": "京都府京都市右京区西院寿町13",
+      "tel": "",
+      "hours": "",
+      "holiday": "",
+      "url": "https://www.kwsuspensions.jp/",
+      "instagram": "https://www.instagram.com/kw_automotive_jp/",
+      "x": "https://x.com/KWautomotiveJP",
+      "photos": []
+    },
+    {
+      "id": "k-one",
+      "name": "共栄タイヤサービス株式会社（K-one）",
+      "name_en": "K-one",
+      "category": "タイヤ・整備",
+      "logo": "img/exhibitors/logo-k-one.svg",
+      "catch": "名古屋発､タイヤ・整備からレース車両まで",
+      "intro": "1966年創業､名古屋市熱田区に本社を置くタイヤ専門店です｡「カーライフレボリューション K-one」として愛知県と北海道に店舗を構え､タイヤ販売・車検整備・パーツ開発に加えて､レーシングカーの製作やレース参戦も行っています｡",
+      "booth": "",
+      "address": "愛知県名古屋市熱田区三本松町2-18（本社・熱田店）",
+      "map_query": "愛知県名古屋市熱田区三本松町2-18 K-one",
+      "tel": "052-871-2055",
+      "hours": "月〜土 9:00〜18:00／日・祝 10:00〜18:00（熱田店）",
+      "holiday": "年中無休（年末年始・夏季・GWを除く）",
+      "url": "https://www.k-one1966.com/",
       "instagram": "",
-      "x": "https://x.com/",
-      "photos": [
-        {
-          "src": "img/gal/G191.webp",
-          "alt": "車高を落とした白のGR86（ダミー写真）"
-        },
-        {
-          "src": "img/gal/G151.webp",
-          "alt": "サンプルサスペンション工業の写真 2（ダミー写真）"
-        }
-      ]
+      "x": "https://x.com/k_one1966",
+      "photos": []
     },
     {
-      "id": "dummy-aero",
-      "name": "ダミーエアロデザイン",
-      "name_en": "DUMMY AERO",
-      "category": "パーツ",
-      "logo": "img/exhibitors/logo-dummy-aero.svg",
-      "catch": "純正の形を生かすカーボンエアロ",
-      "intro": "純正ラインに合わせたカーボン製のリップ・ウイング・ディフューザーを製作しています（ダミーの紹介文です）｡",
-      "booth": "装着車の展示・パーツの実物展示",
-      "address": "埼玉県〇〇市〇〇10-11（ダミー）",
-      "map_query": "富士スピードウェイ",
-      "tel": "000-0000-0004",
-      "hours": "10:00〜19:00",
-      "holiday": "火曜",
-      "url": "https://example.com/",
-      "instagram": "https://www.instagram.com/",
-      "x": "https://x.com/",
-      "photos": [
-        {
-          "src": "img/gal/G181.webp",
-          "alt": "黒のGRスープラ（ダミー写真）"
-        },
-        {
-          "src": "img/gal/G161.webp",
-          "alt": "ダミーエアロデザインの写真 2（ダミー写真）"
-        }
-      ]
-    },
-    {
-      "id": "sample-coating",
-      "name": "サンプルコーティング",
-      "name_en": "SAMPLE COATING",
-      "category": "コーティング",
-      "logo": "img/exhibitors/logo-sample-coating.svg",
-      "catch": "濃色車の深いツヤを長く保つガラスコーティング",
-      "intro": "GR車の施工実績が多いコーティング専門店です（ダミーの紹介文です）｡会場では施工前後のパネル比較と､洗車のコツをお伝えします｡",
-      "booth": "施工前後のパネル比較・メンテナンス相談",
-      "address": "東京都〇〇区〇〇12-13（ダミー）",
-      "map_query": "富士スピードウェイ",
-      "tel": "000-0000-0005",
-      "hours": "9:00〜18:00",
-      "holiday": "月曜",
-      "url": "https://example.com/",
-      "instagram": "https://www.instagram.com/",
+      "id": "garage-vary",
+      "name": "株式会社ガレージ・ベリー",
+      "name_en": "GARAGE VARY",
+      "category": "エアロ",
+      "logo": "img/exhibitors/logo-vary.svg",
+      "catch": "FRP・カーボンのエアロを自社で製作",
+      "intro": "1988年から､FRP・カーボン製のエアロパーツやボディパーツを製作しています｡ブランド名のVARYは「変える」という意味で､見た目だけでなく機能も意識したパーツをGRヤリス・GRカローラ・86などに展開しています｡",
+      "booth": "",
+      "address": "埼玉県和光市下新倉5-18-21",
+      "map_query": "埼玉県和光市下新倉5-18-21 ガレージベリー",
+      "tel": "048-469-1708",
+      "hours": "",
+      "holiday": "",
+      "url": "https://vary.co.jp/",
+      "instagram": "https://www.instagram.com/garage_vary/",
       "x": "",
-      "photos": [
-        {
-          "src": "img/gal/G231.webp",
-          "alt": "ヘッドライトに映り込む会場の景色（ダミー写真）"
-        },
-        {
-          "src": "img/gal/G201.webp",
-          "alt": "サンプルコーティングの写真 2（ダミー写真）"
-        }
-      ]
-    },
-    {
-      "id": "dummy-wrap",
-      "name": "ダミーラッピングスタジオ",
-      "name_en": "DUMMY WRAP STUDIO",
-      "category": "ラッピング",
-      "logo": "img/exhibitors/logo-dummy-wrap.svg",
-      "catch": "色替え・部分ラッピング・PPFまで",
-      "intro": "フルラッピングによる色替えから､ルーフやミラーの部分ラッピング､傷を防ぐプロテクションフィルムまで手がけています（ダミーの紹介文です）｡",
-      "booth": "カラーサンプルの展示・お見積り相談",
-      "address": "静岡県〇〇市〇〇14-15（ダミー）",
-      "map_query": "富士スピードウェイ",
-      "tel": "000-0000-0006",
-      "hours": "10:00〜19:00",
-      "holiday": "不定休",
-      "url": "https://example.com/",
-      "instagram": "https://www.instagram.com/",
-      "x": "https://x.com/",
-      "photos": [
-        {
-          "src": "img/gal/G271.webp",
-          "alt": "オレンジのGRスープラ（ダミー写真）"
-        },
-        {
-          "src": "img/gal/G281.webp",
-          "alt": "ダミーラッピングスタジオの写真 2（ダミー写真）"
-        }
-      ]
+      "photos": []
     }
   ]
 }

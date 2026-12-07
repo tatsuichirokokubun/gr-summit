@@ -5,7 +5,7 @@
   if(!root) return;
   var BASE = root.getAttribute('data-ex-base') || '';
   var PAGE = BASE + 'exhibitors/';
-  var CATS = ['ホイール','パーツ','コーティング','ラッピング'];
+  var CATS = ['ホイール','サスペンション','エアロ','タイヤ・整備','パーツ','コーティング','ラッピング'];
   var REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
@@ -74,7 +74,7 @@
     }
     el.innerHTML = list.map(function(x){
       return '<li class="ex-card">' +
-        '<a class="ex-card-logo" href="' + PAGE + '#' + esc(x.id) + '"><img src="' + BASE + esc(x.logo) + '" alt="" width="320" height="120" loading="lazy"></a>' +
+        '<a class="ex-card-logo" href="' + PAGE + '#' + esc(x.id) + '"><img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + '" width="320" height="120" loading="lazy"></a>' +
         '<div class="ex-card-body">' +
           '<a class="ex-cat" href="' + catHref(x.category) + '">' + esc(x.category) + '</a>' +
           '<a class="ex-card-name" href="' + PAGE + '#' + esc(x.id) + '">' + esc(x.name) + '</a>' +
