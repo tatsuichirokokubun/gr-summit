@@ -109,7 +109,7 @@
     if(!el) return;
     el.innerHTML = list.map(function(x){
       var rows = [];
-      if(x.address) rows.push('<div><dt>所在地</dt><dd>' + esc(x.address) + (x.map_query ? '<br><a href="' + mapHref(x.map_query) + '"' + EXT + '>Googleマップで見る</a>' : '') + '</dd></div>');
+      if(x.address) rows.push('<div><dt>所在地</dt><dd>' + esc(x.address) + ((x.map_url || x.map_query) ? '<br><a href="' + esc(x.map_url || mapHref(x.map_query)) + '"' + EXT + '>Googleマップで見る</a>' : '') + '</dd></div>');
       if(x.tel) rows.push('<div><dt>電話番号</dt><dd><a href="' + telHref(x.tel) + '">' + esc(x.tel) + '</a></dd></div>');
       if(x.hours) rows.push('<div><dt>営業時間</dt><dd>' + esc(x.hours) + '</dd></div>');
       if(x.holiday) rows.push('<div><dt>定休日</dt><dd>' + esc(x.holiday) + '</dd></div>');
