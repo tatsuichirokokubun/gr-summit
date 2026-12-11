@@ -1,5 +1,4 @@
 /* ---------- 出展社（ロゴ帯・トップ紹介・出展社ページ） ---------- */
-.ex-preview-flag{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:400;background:#ffd400;color:#000;font-size:14px;font-weight:800;line-height:1.4;padding:8px 12px;border:2px solid #000;pointer-events:none}
 
 .ex-cat{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;line-height:1;padding:6px 8px;border:1px solid currentColor;color:var(--red)}
 

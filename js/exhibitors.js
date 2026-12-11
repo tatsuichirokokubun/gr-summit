@@ -35,7 +35,7 @@
     if(n) n.textContent = list.length;
     function item(x, clone){
       return '<li' + (clone ? ' aria-hidden="true"' : '') + '><a class="ex-logo" href="' + PAGE + '#' + esc(x.id) + '"' + (clone ? ' tabindex="-1"' : '') + '>' +
-        '<img src="' + BASE + esc(x.logo) + '" alt="' + (clone ? '' : esc(x.name)) + '" width="320" height="120" decoding="async"></a></li>';
+        '<img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + '" width="320" height="120" decoding="async"></a></li>';
     }
     var box = document.querySelector('[data-ex-marquee]');
     if(REDUCE || !box){ el.innerHTML = list.map(function(x){ return item(x, false); }).join(''); return; }

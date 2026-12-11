@@ -539,7 +539,8 @@ body{line-break:strict;word-break:auto-phrase}
 .flow-card.press,.flow-card.camera{border-top-color:var(--mute)}
 .flow-note{font-size:12px;line-height:1.7;color:var(--mute)}
 .flow-mail{font-size:15px;font-weight:800;letter-spacing:.02em;word-break:break-all}
-@media (max-width:1024px){.flow-sub{grid-template-columns:1fr}}
+@media (max-width:1024px){.flow-sub{grid-template-columns:minmax(0,1fr)}}
+.flow-mail{overflow-wrap:anywhere}
 
 /* theme song */
 .song{position:relative;overflow:hidden;padding:96px 0;background:#0b0b0b;color:#fff;border-top:4px solid var(--red)}
@@ -591,3 +592,4 @@ body{line-break:strict;word-break:auto-phrase}
   .faq-tab:first-child{grid-column:1/-1}
 }
 @media (prefers-reduced-motion:reduce){.faq-tab{transition:none}}
+.open-txt a{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px}
