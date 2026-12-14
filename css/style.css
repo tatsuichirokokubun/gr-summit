@@ -541,6 +541,8 @@ body{line-break:strict;word-break:auto-phrase}
 .flow-mail{font-size:15px;font-weight:800;letter-spacing:.02em;word-break:break-all}
 @media (max-width:1024px){.flow-sub{grid-template-columns:minmax(0,1fr)}}
 .flow-mail{overflow-wrap:anywhere}
+/* スマホ幅で長い見出しがカードを押し広げ横スクロールになるのを防ぐ（2026-12-15） */
+@media (max-width:560px){.flow-card h3{font-size:22px}}
 
 /* theme song */
 .song{position:relative;overflow:hidden;padding:96px 0;background:#0b0b0b;color:#fff;border-top:4px solid var(--red)}
