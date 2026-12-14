@@ -129,7 +129,7 @@ a.ex-cat:hover{background:var(--red);color:#fff;border-color:var(--red)}
 .ex-catbar-k{font-size:14px;font-weight:700;color:var(--mute)}
 .ex-catbar-list{display:flex;gap:8px;flex-wrap:wrap}
 a.ex-chip{text-decoration:none}
-.ex-cards{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#000;border:1px solid var(--line)}  /* 空きマスは黒（2026-12-15 本人） */
+.ex-cards{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#0d0d10;border:1px solid var(--line)}  /* 空きマスはセクションの背景と同じ色（2026-12-15 本人） */
 .ex-cards>li{outline:1px solid var(--line)}
 .ex-card{background:#0d0d10;padding:24px;display:flex;flex-direction:column;gap:16px;min-width:0}
 .ex-card-logo{display:flex;align-items:center;justify-content:center;background:#fff;aspect-ratio:16/9;padding:16px 24px;outline:2px solid transparent;outline-offset:-2px;transition:outline-color .2s}
