@@ -18,7 +18,8 @@
       "url": "https://www.rayswheels.co.jp/",
       "instagram": "https://www.instagram.com/rayswheels_official/",
       "x": "https://x.com/rayswheels_",
-      "photos": []
+      "photos": [],
+      "scale": 75
     },
     {
       "id": "kw",
@@ -57,7 +58,8 @@
       "url": "https://www.k-one1966.com/",
       "instagram": "",
       "x": "https://x.com/k_one1966",
-      "photos": []
+      "photos": [],
+      "scale": 85
     },
     {
       "id": "garage-vary",
@@ -76,7 +78,8 @@
       "url": "https://vary.co.jp/",
       "instagram": "https://www.instagram.com/garage_vary/",
       "x": "",
-      "photos": []
+      "photos": [],
+      "scale": 45
     }
   ]
 }
