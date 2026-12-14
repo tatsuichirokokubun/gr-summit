@@ -6,7 +6,7 @@
    ========================================================= */
 const PHOTOS = (window.GR_PHOTOS || []);          // [[id,w,h], ...] ギャラリー全写真（2026年）
 const MV = (window.GR_MV || []);                   // メインビジュアル背景（縦長切り抜き）
-const ENTRY_START = new Date(Date.UTC(2026,11,14,15,0,0)); // エントリー開始＝日本時間 2026年12月15日 0時（開始時刻未定のため日付の始まりで計算）
+const ENTRY_START = new Date('2026-12-15T20:00:00+09:00');
 const AUTO_DURATION = 4200;                        // 初回自動スクロール時間(ms)
 const SCENE_COUNT_PC = 160, SCENE_COUNT_SP = 96;   // 流れるギャラリーに使う枚数（毎回ランダム）
 const ARC_STEP = 48;                               // 「もっと見る」1回で増やす枚数
