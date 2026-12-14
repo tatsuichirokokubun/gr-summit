@@ -80,7 +80,12 @@
           '<a class="ex-card-name" href="' + PAGE + '#' + esc(x.id) + '">' + esc(x.name) + '</a>' +
           '<p class="ex-card-catch">' + esc(x.catch) + '</p>' +
         '</div></li>';
-    }).join('');
+    }).join('') +
+      /* 次の出展社の発表待ち（2次公開まで） */
+      '<li class="ex-card ex-card-soon">' +
+        '<div class="ex-soon-box"><span class="ex-soon-next">NEXT</span><span class="ex-soon-ttl">COMING SOON</span></div>' +
+        '<div class="ex-card-body"><p class="ex-card-name">2次公開まで少々お待ちください</p></div>' +
+      '</li>';
   }
 
   /* ---------- 出展社ページ（exhibitors/） ---------- */

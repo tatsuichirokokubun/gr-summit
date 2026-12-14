@@ -593,3 +593,10 @@ body{line-break:strict;word-break:auto-phrase}
 }
 @media (prefers-reduced-motion:reduce){.faq-tab{transition:none}}
 .open-txt a{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+/* 受付中：日付とカウントダウンを外し、「参加車両エントリー受付中」を大きく中央に（2026-12-15 本人） */
+.open.is-open .open-grid{grid-template-columns:1fr;justify-items:center;text-align:center}
+.open.is-open .open-date{display:none}
+.open.is-open .open-txt h2{font-size:clamp(22px,6.4vw,56px);line-height:1.25;letter-spacing:.04em}
+.open.is-open .open-txt span{font-size:clamp(14px,1.4vw,17px);margin-top:10px}
+.open.is-open .open-txt h2{white-space:nowrap}
+.open.is-open .open-txt span{white-space:normal}

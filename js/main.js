@@ -128,6 +128,7 @@ function updateEntry(){
   const ms=ENTRY_START-new Date();
   if(ms<=0){
     $('cd').style.display='none';
+    $('cd').closest('.open').classList.add('is-open'); // 受付中は見出しを大きく中央に（2026-12-15 本人）
     $('open-ttl').textContent='参加車両エントリー受付中';
     return false;
   }

@@ -137,6 +137,10 @@ a.ex-chip{text-decoration:none}
 .ex-card-name{font-size:18px;font-weight:800;line-height:1.45;color:var(--white);text-decoration:none;overflow-wrap:anywhere;padding:2px 0}
 .ex-card-name:hover{text-decoration:underline;text-underline-offset:4px}
 .ex-card-catch{font-size:15px;color:#c9c9cf;line-height:1.6}
+.ex-soon-box{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:#000;border:1px solid #3a3a40;aspect-ratio:8/3;padding:16px 24px;text-align:center}
+.ex-soon-next{font-size:12px;font-weight:800;letter-spacing:.24em;color:var(--red)}
+.ex-soon-ttl{font-size:28px;font-weight:800;letter-spacing:.08em;line-height:1.1;color:var(--white)}
+.ex-card-soon .ex-card-name:hover{text-decoration:none}
 
 /* 出展社ページ：ロゴ → 写真のスライダー */
 .ex-slider{position:relative;align-self:start;min-width:0}
@@ -165,6 +169,8 @@ a.ex-chip{text-decoration:none}
   .ex-card-logo{padding:8px 10px}
   .ex-card-name{font-size:15px}
   .ex-card-catch{font-size:14px}
+  .ex-soon-box{padding:8px 10px}
+  .ex-soon-ttl{font-size:18px}
   .ex-catbar{gap:8px;margin-bottom:20px}
   .ex-nav{top:calc(50% - 40px);width:44px;height:44px}
 }
