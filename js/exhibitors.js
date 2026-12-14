@@ -95,7 +95,7 @@
     var total = slides.length;
     var html = slides.map(function(s, i){
       var lbl = (i + 1) + ' / ' + total;
-      if(s.logo) return '<li class="ex-slide ex-slide-logo" role="group" aria-roledescription="スライド" aria-label="' + lbl + '"><img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + ' ロゴ" width="320" height="120"></li>';
+      if(s.logo) return '<li class="ex-slide ex-slide-logo" role="group" aria-roledescription="スライド" aria-label="' + lbl + '"><img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + ' ロゴ"' + sz(x) + ' width="320" height="120"></li>';
       return '<li class="ex-slide" role="group" aria-roledescription="スライド" aria-label="' + lbl + '"><img src="' + BASE + esc(s.src) + '" alt="' + esc(s.alt) + '" width="1080" height="720" loading="lazy" decoding="async"></li>';
     }).join('');
     var dots = slides.map(function(s, i){
