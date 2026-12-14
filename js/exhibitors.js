@@ -14,7 +14,7 @@
   function catHref(c){ return PAGE + '?cat=' + encodeURIComponent(c); }
   function shuffle(a){ a = a.slice(); for(var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function usedCats(list){ return CATS.filter(function(c){ return list.some(function(x){ return x.category === c; }); }); }
-  function sz(x){ return x.scale ? ' style="width:' + x.scale + '%;height:' + x.scale + '%"' : ''; }  /* ロゴごとの大きさ（%）。見た目の面積をそろえる */
+  function sz(x, page){ var v = (page && x.scale_page) || x.scale; return v ? ' style="width:' + v + '%;height:' + v + '%"' : ''; }  /* ロゴごとの大きさ（%）。見た目の面積をそろえる */
   var EXT = ' target="_blank" rel="noopener"';
 
   fetch(BASE + 'data/exhibitors.json', {cache:'no-cache'})
@@ -95,7 +95,7 @@
     var total = slides.length;
     var html = slides.map(function(s, i){
       var lbl = (i + 1) + ' / ' + total;
-      if(s.logo) return '<li class="ex-slide ex-slide-logo" role="group" aria-roledescription="スライド" aria-label="' + lbl + '"><img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + ' ロゴ"' + sz(x) + ' width="320" height="120"></li>';
+      if(s.logo) return '<li class="ex-slide ex-slide-logo" role="group" aria-roledescription="スライド" aria-label="' + lbl + '"><img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + ' ロゴ"' + sz(x, 1) + ' width="320" height="120"></li>';
       return '<li class="ex-slide" role="group" aria-roledescription="スライド" aria-label="' + lbl + '"><img src="' + BASE + esc(s.src) + '" alt="' + esc(s.alt) + '" width="1080" height="720" loading="lazy" decoding="async"></li>';
     }).join('');
     var dots = slides.map(function(s, i){
