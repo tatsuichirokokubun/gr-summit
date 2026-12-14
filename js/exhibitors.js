@@ -14,6 +14,7 @@
   function catHref(c){ return PAGE + '?cat=' + encodeURIComponent(c); }
   function shuffle(a){ a = a.slice(); for(var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function usedCats(list){ return CATS.filter(function(c){ return list.some(function(x){ return x.category === c; }); }); }
+  function sz(x){ return x.scale ? ' style="width:' + x.scale + '%;height:' + x.scale + '%"' : ''; }  /* ロゴごとの大きさ（%）。見た目の面積をそろえる */
   var EXT = ' target="_blank" rel="noopener"';
 
   fetch(BASE + 'data/exhibitors.json', {cache:'no-cache'})
@@ -35,7 +36,7 @@
     if(n) n.textContent = list.length;
     function item(x, clone){
       return '<li' + (clone ? ' aria-hidden="true"' : '') + '><a class="ex-logo" href="' + PAGE + '#' + esc(x.id) + '"' + (clone ? ' tabindex="-1"' : '') + '>' +
-        '<img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + '" width="320" height="120" decoding="async"></a></li>';
+        '<img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + '"' + sz(x) + ' width="320" height="120" decoding="async"></a></li>';
     }
     var box = document.querySelector('[data-ex-marquee]');
     if(REDUCE || !box){ el.innerHTML = list.map(function(x){ return item(x, false); }).join(''); return; }
@@ -74,7 +75,7 @@
     }
     el.innerHTML = list.map(function(x){
       return '<li class="ex-card">' +
-        '<a class="ex-card-logo" href="' + PAGE + '#' + esc(x.id) + '"><img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + '" width="320" height="120" loading="lazy"></a>' +
+        '<a class="ex-card-logo" href="' + PAGE + '#' + esc(x.id) + '"><img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + '"' + sz(x) + ' width="320" height="120" loading="lazy"></a>' +
         '<div class="ex-card-body">' +
           '<a class="ex-cat" href="' + catHref(x.category) + '">' + esc(x.category) + '</a>' +
           '<a class="ex-card-name" href="' + PAGE + '#' + esc(x.id) + '">' + esc(x.name) + '</a>' +
