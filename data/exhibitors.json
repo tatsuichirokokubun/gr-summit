@@ -48,7 +48,7 @@
       "category": "タイヤ・整備",
       "logo": "img/exhibitors/logo-k-one.avif",
       "catch": "名古屋発､タイヤ・整備からレース車両まで",
-      "intro": "1966年創業､名古屋市熱田区に本社を置くタイヤ専門店です｡「カーライフレボリューション K-one」として愛知県と北海道に店舗を構え､タイヤ販売・車検整備・パーツ開発に加えて､レーシングカーの製作やレース参戦も行っています｡当日はもしかしたら〇〇ゴーストの告知兼宣伝カーが展示されるかも…",
+      "intro": "1966年創業､名古屋市熱田区に本社を置くタイヤ専門店です｡「カーライフレボリューション K-one」として愛知県と北海道に店舗を構え､タイヤ販売・車検整備・パーツ開発に加えて､レーシングカーの製作や全日本ラリー選手権､GR86/BRZ Cup参戦も行っています｡当日は競技車両がやってくる…!間近で見れるチャンス!",
       "booth": "",
       "address": "〒456-0032 愛知県名古屋市熱田区三本松町2-18（本社・熱田店）",
       "map_query": "愛知県名古屋市熱田区三本松町2-18 K-one",
@@ -58,7 +58,16 @@
       "url": "https://www.k-one1966.com/",
       "instagram": "https://www.instagram.com/kone_racing/",
       "x": "https://x.com/k_one1966",
-      "photos": [],
+      "photos": [
+        {
+          "src": "img/exhibitors/photos/k-one-gr86-cup.webp",
+          "alt": "GR86/BRZ Cupを走るK-oneの17号車"
+        },
+        {
+          "src": "img/exhibitors/photos/k-one-gr86-rally.webp",
+          "alt": "全日本ラリー選手権を走るK-oneの30号車"
+        }
+      ],
       "scale": 85
     },
     {
