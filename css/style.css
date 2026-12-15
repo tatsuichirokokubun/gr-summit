@@ -429,8 +429,8 @@ footer b{color:var(--white);display:block;margin-bottom:4px;font-weight:700}
 @media (max-width:768px){
   .sec{padding:88px 0}
   .open{padding:36px 0}
-  .cd{justify-content:center;max-width:320px;margin:0 auto}
-  .cd div{min-width:0;flex:1}
+  .cd{justify-content:center;max-width:320px;width:100%;margin:0 auto}  /* 数字で幅が揺れないよう固定（2026-12-15 本人） */
+  .cd div{min-width:0;flex:1 1 0}
   .stats{grid-template-columns:1fr}
   .stat.big{border-left:0;border-top:1px solid var(--rule)}
   .line-proof{padding:52px 0}
