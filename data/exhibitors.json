@@ -68,7 +68,7 @@
       "category": "エアロ",
       "logo": "img/exhibitors/logo-vary.png",
       "catch": "FRP・カーボンのエアロを自社で製作",
-      "intro": "1988年から､FRP・カーボン製のエアロパーツやボディパーツを製作しています｡ブランド名のVARYは「変える」という意味で､見た目だけでなく機能も意識したパーツをGRヤリス・GRカローラ・86などに展開しています｡",
+      "intro": "自社開発､自社生産しているエアロパーツメーカーです｡GR86､GRヤリス､GRカローラのエアロパーツを販売しております｡エアロパーツ全商品イベント価格にてご注文可能です｡また展示車両は弊社エアロパーツを取り付けしたGRヤリス､GRカローラです｡ぜひご覧ください｡",
       "booth": "",
       "address": "〒351-0111 埼玉県和光市下新倉5-18-21",
       "map_query": "埼玉県和光市下新倉5-18-21 ガレージベリー",
@@ -78,7 +78,16 @@
       "url": "https://vary.co.jp/",
       "instagram": "https://www.instagram.com/garage_vary/",
       "x": "",
-      "photos": [],
+      "photos": [
+        {
+          "src": "img/exhibitors/photos/vary-gr-corolla.webp",
+          "alt": "ガレージ・ベリーのエアロパーツを付けた白いGRカローラ"
+        },
+        {
+          "src": "img/exhibitors/photos/vary-gr-yaris.webp",
+          "alt": "ガレージ・ベリーのエアロパーツを付けた白いGRヤリス"
+        }
+      ],
       "scale": 55,
       "scale_page": 70
     }
