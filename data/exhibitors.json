@@ -38,7 +38,16 @@
       "url": "https://www.kwsuspensions.jp/",
       "instagram": "https://www.instagram.com/kw_automotive_jp/",
       "x": "https://x.com/KWautomotiveJP",
-      "photos": [],
+      "photos": [
+        {
+          "src": "img/exhibitors/photos/kw-gr86.webp",
+          "alt": "KWのサスペンションを付けた黒いGR86"
+        },
+        {
+          "src": "img/exhibitors/photos/kw-gr-corolla.webp",
+          "alt": "KWのサスペンションを付けた白いGRカローラ"
+        }
+      ],
       "map_url": "https://maps.app.goo.gl/1yqq6FbvvHkWAtFr6"
     },
     {
