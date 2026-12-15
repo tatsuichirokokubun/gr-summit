@@ -27,7 +27,7 @@
         {
           "src": "img/exhibitors/photos/rays-booth.webp",
           "alt": "RAYSのテントとホイールを並べたブース",
-          "pos": "50% 100%"
+          "pos": "50% 85%"
         }
       ],
       "scale": 75
@@ -85,9 +85,9 @@
           "alt": "GR86/BRZ Cupを走るK-oneの17号車"
         },
         {
-          "src": "img/exhibitors/photos/k-one-gr86-rally-v3.webp",
+          "src": "img/exhibitors/photos/k-one-gr86-rally-v4.webp",
           "alt": "全日本ラリー選手権を走るK-oneの30号車",
-          "pos": "50% 80%"
+          "pos": "50% 68%"
         }
       ],
       "scale": 85
