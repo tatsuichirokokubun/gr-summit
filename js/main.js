@@ -376,6 +376,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
   const list=document.querySelector('.faq-tabs'); if(!list) return;
   const tabs=[...list.querySelectorAll('[role=tab]')];
   const panels=tabs.map(t=>document.getElementById(t.getAttribute('aria-controls')));
+  tabs.forEach((t,i)=>{ const n=t.querySelector('.faq-n'); if(n) n.textContent=panels[i].querySelectorAll('details').length; });
   function select(i,focus){
     tabs.forEach((t,j)=>{ const on=i===j; t.setAttribute('aria-selected',on); t.tabIndex=on?0:-1; panels[j].hidden=!on; });
     panels[i].querySelectorAll('.rv:not(.in)').forEach(el=>el.classList.add('in'));
