@@ -8,7 +8,7 @@
       "category": "ホイール",
       "logo": "img/exhibitors/logo-rays.svg",
       "catch": "レースから生まれたホイールづくり",
-      "intro": "大阪・東大阪のホイールメーカーです｡VOLK RACING､gramLIGHTS､HOMURAなどのブランドを展開し､「The Concept is Racing」を掲げてモータースポーツで培った技術を市販ホイールに生かしています｡",
+      "intro": "RAYSブースでは､GRオーナーの皆さまに向けて､RAYS・MIDのホイールを展示します｡デモカーでは､ホイールを装着したときの車両全体の印象や､デザイン・カラーの見え方を実車でご覧いただけます｡初めてのホイール交換をご検討中の方も､愛車に合う一本を探しに､ぜひRAYSブースへお立ち寄りください｡",
       "booth": "",
       "address": "〒577-0016 大阪府東大阪市長田西2-4-7 RAYSビル5F",
       "map_query": "大阪府東大阪市長田西2-4-7 株式会社レイズ",
@@ -18,7 +18,16 @@
       "url": "https://www.rayswheels.co.jp/",
       "instagram": "https://www.instagram.com/rayswheels_official/",
       "x": "https://x.com/rayswheels_",
-      "photos": [],
+      "photos": [
+        {
+          "src": "img/exhibitors/photos/rays-wheel-wall.webp",
+          "alt": "イベント会場にずらりと並んだRAYSのホイール"
+        },
+        {
+          "src": "img/exhibitors/photos/rays-booth.webp",
+          "alt": "RAYSのテントとホイールを並べたブース"
+        }
+      ],
       "scale": 75
     },
     {
