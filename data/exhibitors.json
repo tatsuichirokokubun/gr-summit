@@ -21,11 +21,13 @@
       "photos": [
         {
           "src": "img/exhibitors/photos/rays-wheel-wall.webp",
-          "alt": "イベント会場にずらりと並んだRAYSのホイール"
+          "alt": "イベント会場にずらりと並んだRAYSのホイール",
+          "pos": "50% 100%"
         },
         {
           "src": "img/exhibitors/photos/rays-booth.webp",
-          "alt": "RAYSのテントとホイールを並べたブース"
+          "alt": "RAYSのテントとホイールを並べたブース",
+          "pos": "50% 100%"
         }
       ],
       "scale": 75
@@ -50,7 +52,8 @@
       "photos": [
         {
           "src": "img/exhibitors/photos/kw-gr86.webp",
-          "alt": "KWのサスペンションを付けた黒いGR86"
+          "alt": "KWのサスペンションを付けた黒いGR86",
+          "pos": "50% 90%"
         },
         {
           "src": "img/exhibitors/photos/kw-gr-corolla.webp",
@@ -82,8 +85,9 @@
           "alt": "GR86/BRZ Cupを走るK-oneの17号車"
         },
         {
-          "src": "img/exhibitors/photos/k-one-gr86-rally-trim.webp",
-          "alt": "全日本ラリー選手権を走るK-oneの30号車"
+          "src": "img/exhibitors/photos/k-one-gr86-rally-v3.webp",
+          "alt": "全日本ラリー選手権を走るK-oneの30号車",
+          "pos": "50% 80%"
         }
       ],
       "scale": 85

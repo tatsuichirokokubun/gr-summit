@@ -96,7 +96,7 @@
     var html = slides.map(function(s, i){
       var lbl = (i + 1) + ' / ' + total;
       if(s.logo) return '<li class="ex-slide ex-slide-logo" role="group" aria-roledescription="スライド" aria-label="' + lbl + '"><img src="' + BASE + esc(x.logo) + '" alt="' + esc(x.name) + ' ロゴ"' + sz(x, 1) + ' width="320" height="120"></li>';
-      return '<li class="ex-slide" role="group" aria-roledescription="スライド" aria-label="' + lbl + '"><img src="' + BASE + esc(s.src) + '" alt="' + esc(s.alt) + '" width="1080" height="720" loading="lazy" decoding="async"></li>';
+      return '<li class="ex-slide" role="group" aria-roledescription="スライド" aria-label="' + lbl + '"><img src="' + BASE + esc(s.src) + '" alt="' + esc(s.alt) + '"' + (s.pos ? ' style="object-position:' + esc(s.pos) + '"' : '') + ' width="1080" height="720" loading="lazy" decoding="async"></li>';
     }).join('');
     var dots = slides.map(function(s, i){
       return '<button type="button" class="ex-dot" data-go="' + i + '" aria-label="' + (i ? '写真' + i : 'ロゴ') + 'を表示"' + (i ? '' : ' aria-current="true"') + '></button>';
