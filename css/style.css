@@ -602,3 +602,14 @@ body{line-break:strict;word-break:auto-phrase}
 .open.is-open .open-txt span{font-size:clamp(14px,1.4vw,17px);margin-top:10px}
 .open.is-open .open-txt h2{white-space:nowrap}
 .open.is-open .open-txt span{white-space:normal}
+
+/* ---------- 開催概要「その他の詳細」アコーディオン（2026-12-16 本人：詳細・料金・注意事項・主催をまとめてスクロールを減らす。境界線は1本に） ---------- */
+.ol-more{border-bottom:1px solid var(--rule-d)}
+.ol-more summary{list-style:none;cursor:pointer;display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;padding:20px 0;font-weight:800;font-size:16px}
+.ol-more summary::-webkit-details-marker{display:none}
+.ol-more summary::before{content:"+";display:inline-grid;place-items:center;width:24px;height:24px;background:var(--red);color:#fff;font-size:17px;line-height:1}
+.ol-more[open] summary::before{content:"−"}
+.ol-more summary span{color:var(--mute);font-size:13px;font-weight:700}
+.ol-more summary:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.ol-more .ol-list{margin-top:0;border-top:1px solid var(--rule-d)}
+.ol-more .ol-list dd a{color:#fff;text-decoration:underline}
