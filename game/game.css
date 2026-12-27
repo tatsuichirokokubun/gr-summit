@@ -104,3 +104,7 @@ footer{border-top:1px solid var(--line);padding:28px 24px calc(28px + env(safe-a
 
 /* hidden属性の要素は必ず隠す（プレイ数が100に届くまで出さない） */
 [hidden]{display:none!important}
+.alt-entry{font-size:12px!important;text-align:center;margin:-2px 0 4px}
+.info .alt-entry{text-align:left;margin:-8px 0 16px}
+.alt-entry a{color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+.alt-entry a:hover{color:#fff}
