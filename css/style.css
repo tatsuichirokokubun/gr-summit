@@ -330,6 +330,9 @@ footer b{color:var(--white);display:block;margin-bottom:4px;font-weight:700}
 .lp-mini b{color:var(--red);font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}
 .lp-mini small{display:block;font-size:11px;color:var(--mute);font-weight:400}
 .lp-mini+.btn{margin-top:0}
+.alt-entry{margin-top:-4px;text-align:center;font-size:12px}
+.alt-entry a{color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+.alt-entry a:hover{color:#fff}
 @media (max-width:1024px){.lp-in{grid-template-columns:1fr;text-align:left}}
 @media (max-width:768px){
   .game-bnr{padding:64px 0 72px;background-image:url("../img/game-shot-sp.webp");background-position:center bottom}
